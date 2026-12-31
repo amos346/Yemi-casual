@@ -1,0 +1,6 @@
+{
+  "name": "Yemi Casual Fashion World",
+  "description": "Minimalist luxury casual apparel and streetwear from Gwarinpa Estate, Abuja & Port Harcourt, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
